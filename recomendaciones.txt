@@ -1,0 +1,56 @@
+D'LIRIO LENCERIA · DASHBOARD LEAN 2025 (STREAMLIT)
+=================================================
+
+1) COMO EJECUTARLO
+   - Deja estos archivos en la misma carpeta: app.py, logo_dlirio.png, requirements.txt
+   - (Opcional, para forzar el tema claro) crea la carpeta .streamlit y copia dentro config.toml
+   - Instala:   pip install -r requirements.txt
+   - Ejecuta:   streamlit run app.py
+   - Si no encuentra logo_dlirio.png, la app funciona igual y muestra "D'LIRIO" en texto.
+
+2) QUE TIENE EL DASHBOARD
+   - Barra lateral: escenario de ahorro (Pesimista 70 % / Esperado 100 % / Optimista 120 %),
+     COK (14 % por defecto) y situacion ANTES/DESPUES.
+   - Resumen: indicadores del proyecto consolidado con semaforo, cumplimiento de metas,
+     costos antes/despues, puente ahorro -> beneficio neto y flujo de caja.
+   - Situacion 2025: produccion y defectos por producto, evolucion mensual, trimestres, costos y perdidas.
+   - Objetivos: O1 a O5 con indicadores tecnicos, Pareto de inversion, flujo de caja y VAN por escenario.
+   - Comparativa: ranking por indicador, inversion vs VAN, radar, mapa de calor por escenario y cara a cara.
+   - Conclusiones: resumen de conclusiones y recomendaciones por objetivo.
+
+3) NOTAS SOBRE LOS NUMEROS
+   - Los datos salen de Panel_de_Control_DLirio.xlsx. Con COK 14 % y escenario Esperado se reproducen
+     los VAN, TIR, B/C, PRI y ROI de la hoja Calc.
+   - Consolidado: VAN S/ 248.56, TIR 16.96 %, B/C 1.05, PRI 38.43 meses, ROI 56.13 %.
+     En el primer dashboard HTML (base nueva_base_de_datos) el VAN salia S/ 248.54 y el beneficio
+     neto S/ 1,077.32. La diferencia de S/ 0.02 / S/ 0.01 viene del redondeo: el panel calcula el
+     ahorro del O4 como 507.09 y la base lo muestra como 507.10. Conviene usar un solo set de cifras
+     en el informe final.
+   - Si mueves el COK o el escenario, VAN, TIR, B/C, PRI y ROI cambian; es lo esperado.
+   - Los indicadores "despues" son resultados de panel, metas o proyecciones segun cada registro.
+     El 4.1 % del O4 corresponde a una muestra de 1,000 prendas, no a la tasa anual global (15.32 %).
+
+4) RECOMENDACIONES DEL PROYECTO (del documento Conclusiones y Recomendaciones)
+   O1 Trabajo estandarizado: fichas tecnicas visibles por operacion; verificar parametros de costura
+      al inicio de cada lote; registrar ajustes y cumplimiento del plan; revisar cada semana la brecha
+      frente a la meta de 95 %.
+   O2 SOP y catalogo visual: actualizar el catalogo con fotos y criterios de aceptacion; capacitar a
+      inspectores y operarias; verificaciones cruzadas; analizar cada defecto que llegue a etapas
+      posteriores. Prioridad: cero defectos escapados.
+   O3 SMED y TPM: separar tareas internas y externas; preparar herramientas y materiales antes del
+      cambio de modelo; listas de verificacion y calendario de mantenimiento preventivo; registrar
+      minutos de paro por modelo y sus causas.
+   O4 Six Sigma y Poka-Yoke: verificar calibracion y fijacion de la guia regulable; registrar muestras
+      antes y despues; revisar defectos por tipo y operador; mantener separado el piloto de 1,000
+      prendas de los indicadores anuales.
+   O5 Jidoka y control de materiales: criterios de aceptacion para telas, elasticos y encajes;
+      identificar lotes retenidos; registros de proveedor, lote, inspeccion y liberacion; no usar
+      materiales no conformes sin una decision documentada.
+   Transversal: un responsable por objetivo, revision mensual de KPI, acciones correctivas con fecha
+   y responsable. Antes de presentar los ahorros como logrados, confirmar con registros operativos,
+   cotizaciones y mediciones posteriores a la implementacion.
+
+5) PARA PRESENTAR EN CLASE
+   - Empieza por Resumen, muestra el efecto del escenario Pesimista (VAN negativo) y vuelve a Esperado.
+   - Cierra en Comparativa: O5 lidera en VAN, TIR, B/C, ROI y PRI; O4 tiene el mayor beneficio neto
+     pero la menor TIR (14.92 %, apenas sobre el COK).

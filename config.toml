@@ -1,0 +1,8 @@
+# Copia este archivo dentro de una carpeta llamada .streamlit  (.streamlit/config.toml)
+[theme]
+base = "light"
+primaryColor = "#C51D2C"
+backgroundColor = "#FDF3F3"
+secondaryBackgroundColor = "#FDE4E6"
+textColor = "#5C0F1B"
+font = "sans serif"
